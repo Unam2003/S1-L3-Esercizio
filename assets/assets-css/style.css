@@ -1,14 +1,14 @@
 main {
-  display: block;
-  text-align: center;
-  justify-content: center;
+  margin: auto;
+  width: 700px;
 }
 
 .featured-in {
   color: #b5460f;
   border-left: #ffd877 2px solid;
   font-weight: bold;
-  margin: 0;
+  padding-left: 1rem;
+  margin-bottom: 4rem;
 }
 
 .titolo p {
