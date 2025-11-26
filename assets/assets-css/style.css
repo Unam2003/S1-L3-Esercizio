@@ -2,7 +2,13 @@ main {
   display: block;
   text-align: center;
   justify-content: center;
-  width: ;
+}
+
+.featured-in {
+  color: #b5460f;
+  border-left: #ffd877 2px solid;
+  font-weight: bold;
+  margin: 0;
 }
 
 .titolo p {
@@ -16,6 +22,9 @@ main {
   border: 1px solid #ffd877;
   margin-bottom: 0;
 }
+hr {
+  border: 1px solid #c4f3f2;
+}
 
 .struttura-immagine p {
   color: #888888;
@@ -25,4 +34,9 @@ main {
 
 a {
   color: #107777;
+}
+
+.method {
+  font-size: 1.5rem;
+  margin: auto;
 }
