@@ -1,0 +1,32 @@
+main {
+  display: block;
+  text-align: center;
+  justify-content: center;
+  width: ;
+}
+
+.titolo p {
+  color: #004d4c;
+  background-color: #fdfbf1;
+  padding: 1rem;
+  margin-top: 0;
+  text-align: center;
+}
+.titolo hr {
+  border: 1px solid #ffd877;
+  margin-bottom: 0;
+}
+
+.struttura-immagine p {
+  color: #888888;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+section p {
+  font-size: 1.1rem;
+}
+
+a {
+  color: #107777;
+}
